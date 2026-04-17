@@ -1,0 +1,23 @@
+[0m[[0m[0mdebug[0m] [0m[0mPackaging C:\Digi2\chisel-lab-master\chisel-lab-master\lab6\target\scala-2.13\lab6_2.13-0.1.0-SNAPSHOT.jar ...[0m
+[0m[[0m[0mdebug[0m] [0m[0mInput file mappings:[0m
+[0m[[0m[0mdebug[0m] [0m[0m	Display$$anon$1.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  C:\Digi2\chisel-lab-master\chisel-lab-master\lab6\target\scala-2.13\classes\Display$$anon$1.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	Display$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  C:\Digi2\chisel-lab-master\chisel-lab-master\lab6\target\scala-2.13\classes\Display$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	Display$delayedInit$body.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  C:\Digi2\chisel-lab-master\chisel-lab-master\lab6\target\scala-2.13\classes\Display$delayedInit$body.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	Display.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  C:\Digi2\chisel-lab-master\chisel-lab-master\lab6\target\scala-2.13\classes\Display.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	DisplayMultiplexer$$anon$1.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  C:\Digi2\chisel-lab-master\chisel-lab-master\lab6\target\scala-2.13\classes\DisplayMultiplexer$$anon$1.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	DisplayMultiplexer.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  C:\Digi2\chisel-lab-master\chisel-lab-master\lab6\target\scala-2.13\classes\DisplayMultiplexer.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	SevenSegDecoder$$anon$1.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  C:\Digi2\chisel-lab-master\chisel-lab-master\lab6\target\scala-2.13\classes\SevenSegDecoder$$anon$1.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	SevenSegDecoder$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  C:\Digi2\chisel-lab-master\chisel-lab-master\lab6\target\scala-2.13\classes\SevenSegDecoder$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	SevenSegDecoder$delayedInit$body.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  C:\Digi2\chisel-lab-master\chisel-lab-master\lab6\target\scala-2.13\classes\SevenSegDecoder$delayedInit$body.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	SevenSegDecoder.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  C:\Digi2\chisel-lab-master\chisel-lab-master\lab6\target\scala-2.13\classes\SevenSegDecoder.class[0m
+[0m[[0m[0mdebug[0m] [0m[0mDone packaging.[0m

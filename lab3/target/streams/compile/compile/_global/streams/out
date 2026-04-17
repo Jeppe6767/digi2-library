@@ -1,0 +1,16 @@
+[0m[[0m[31merror[0m] [0m[0mC:\Digi2\chisel-lab-master\chisel-lab-master\lab3\src\main\scala\Mux4.scala:22:3: not found: value next_ab[0m
+[0m[[0m[31merror[0m] [0m[0m  next_ab = mux1.io.y[0m
+[0m[[0m[31merror[0m] [0m[0m  ^[0m
+[0m[[0m[31merror[0m] [0m[0mC:\Digi2\chisel-lab-master\chisel-lab-master\lab3\src\main\scala\Mux4.scala:28:3: not found: value next_cd[0m
+[0m[[0m[31merror[0m] [0m[0m  next_cd = mux2.io.y[0m
+[0m[[0m[31merror[0m] [0m[0m  ^[0m
+[0m[[0m[31merror[0m] [0m[0mC:\Digi2\chisel-lab-master\chisel-lab-master\lab3\src\main\scala\Mux4.scala:31:16: not found: value next_ab[0m
+[0m[[0m[31merror[0m] [0m[0m  mux3.io.a := next_ab[0m
+[0m[[0m[31merror[0m] [0m[0m               ^[0m
+[0m[[0m[31merror[0m] [0m[0mC:\Digi2\chisel-lab-master\chisel-lab-master\lab3\src\main\scala\Mux4.scala:32:16: not found: value next_cd[0m
+[0m[[0m[31merror[0m] [0m[0m  mux3.io.b := next_cd[0m
+[0m[[0m[31merror[0m] [0m[0m               ^[0m
+[0m[[0m[31merror[0m] [0m[0mC:\Digi2\chisel-lab-master\chisel-lab-master\lab3\src\main\scala\Mux4.scala:34:3: not found: value y[0m
+[0m[[0m[31merror[0m] [0m[0m  y := mux3.io.y[0m
+[0m[[0m[31merror[0m] [0m[0m  ^[0m
+[0m[[0m[31merror[0m] [0m[0m5 errors found[0m

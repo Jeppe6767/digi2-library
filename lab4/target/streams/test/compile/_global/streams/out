@@ -1,0 +1,7 @@
+[0m[[0m[31merror[0m] [0m[0mC:\Digi2\chisel-lab-master\chisel-lab-master\lab4\src\test\scala\HeapTest.scala:48:28: not found: value tal3[0m
+[0m[[0m[31merror[0m] [0m[0m      dut.io.newValue.poke(tal3.U)[0m
+[0m[[0m[31merror[0m] [0m[0m                           ^[0m
+[0m[[0m[31merror[0m] [0m[0mC:\Digi2\chisel-lab-master\chisel-lab-master\lab4\src\test\scala\HeapTest.scala:90:26: not found: value tal2[0m
+[0m[[0m[31merror[0m] [0m[0m      dut.io.root.expect(tal2.U)[0m
+[0m[[0m[31merror[0m] [0m[0m                         ^[0m
+[0m[[0m[31merror[0m] [0m[0mtwo errors found[0m

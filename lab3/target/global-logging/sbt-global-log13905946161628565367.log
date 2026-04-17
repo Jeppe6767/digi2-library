@@ -1,0 +1,16 @@
+[debug] > Exec(testOnly Count15Spec, None, None)
+[debug] Evaluating tasks: Test / testOnly
+[debug] Running task... Cancel: Signal, check cycles: false, forcegc: true
+[info] Count15Spec:
+[info] Count15
+[info] - should pass
+[info] Run completed in 3 seconds, 322 milliseconds.
+[info] Total number of tests run: 1
+[info] Suites: completed 1, aborted 0
+[info] Tests: succeeded 1, failed 0, canceled 0, ignored 0, pending 0
+[info] All tests passed.
+[debug] Forcing garbage collection...
+[success] Total time: 5 s, completed 19. feb. 2026 16.40.59
+[debug] > Exec(idea-shell, None, None)
+[debug] > Exec(, None, None)
+[debug] > Exec(idea-shell, None, None)

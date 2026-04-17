@@ -1,0 +1,4 @@
+[0m[[0m[33mwarn[0m] [0m[0mC:\Digi2\chisel-lab-master\chisel-lab-master\lab6\src\main\scala\DisplayMultiplexer.scala:17:20: Pattern definition introduces Unit-valued member of DisplayMultiplexer; consider wrapping it in `locally { ... }`.[0m
+[0m[[0m[33mwarn[0m] [0m[0m  val sevSegDec.io.sw = 0.U(4.W)[0m
+[0m[[0m[33mwarn[0m] [0m[0m                   ^[0m
+[0m[[0m[33mwarn[0m] [0m[0mone warning found[0m

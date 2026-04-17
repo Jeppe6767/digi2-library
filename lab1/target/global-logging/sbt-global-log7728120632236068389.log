@@ -1,0 +1,123 @@
+[debug] > Exec(early(addDefaultCommands), None, None)
+[debug] > Exec(addDefaultCommands, None, None)
+[debug] > Exec(early(initialize), None, None)
+[debug] > Exec(initialize, None, None)
+[debug] > Exec(boot, None, None)
+[debug] > Exec(writeSbtVersion, None, None)
+[debug] > Exec(reload, None, None)
+[debug] > Exec(sbtStashOnFailure, None, None)
+[debug] > Exec(onFailure loadFailed, None, None)
+[debug] > Exec(loadp, None, None)
+[info] welcome to sbt 1.11.5 (Eclipse Adoptium Java 21.0.10)
+[debug]       Load.loadUnit: plugins took 156.0203ms
+[debug]       Load.loadUnit: defsScala took 0.2551ms
+[debug] [Loading] Scanning directory C:\Users\jeppe\.sbt\1.0\plugins
+[debug] [Loading] Found non-root projects 
+[debug] [Loading] Done in C:\Users\jeppe\.sbt\1.0\plugins, returning: ()
+[debug] deducing auto plugins based on known facts Set(Atom(sbt.plugins.CorePlugin)) and clauses Clauses(Clause(Atom(sbt.plugins.JvmPlugin),Set(Atom(sbt.plugins.IvyPlugin)))
+[debug] Clause(Atom(sbt.ScriptedPlugin),Set(Atom(sbt.plugins.JvmPlugin)))
+[debug] Clause(Atom(sbt.plugins.SbtPlugin),Set(Atom(sbt.ScriptedPlugin)))
+[debug] Clause(Atom(sbt.plugins.SemanticdbPlugin),Set(Atom(sbt.plugins.JvmPlugin)))
+[debug] Clause(Atom(sbt.plugins.JUnitXmlReportPlugin),Set(Atom(sbt.plugins.JvmPlugin)))
+[debug] Clause(Atom(sbt.plugins.MiniDependencyTreePlugin),Set(Atom(sbt.plugins.JvmPlugin)))
+[debug] Clause(Atom(sbt.plugins.CorePlugin),Set(Atom(sbt.plugins.IvyPlugin)))
+[debug] Clause(Atom(sbt.plugins.IvyPlugin),Set(Atom(sbt.plugins.JvmPlugin)))
+[debug] Clause(Atom(sbt.plugins.JvmPlugin),Set(Atom(sbt.plugins.SemanticdbPlugin)))
+[debug] Clause(Atom(sbt.plugins.JvmPlugin),Set(Atom(sbt.plugins.JUnitXmlReportPlugin)))
+[debug] Clause(Atom(sbt.plugins.CorePlugin),Set(Atom(sbt.plugins.Giter8TemplatePlugin)))
+[debug] Clause(Atom(sbt.plugins.JvmPlugin),Set(Atom(sbt.plugins.MiniDependencyTreePlugin))))
+[debug]   :: deduced result: Matched(sbt.plugins.CorePlugin,sbt.plugins.Giter8TemplatePlugin,sbt.plugins.IvyPlugin,sbt.plugins.JvmPlugin,sbt.plugins.MiniDependencyTreePlugin,sbt.plugins.JUnitXmlReportPlugin,sbt.plugins.SemanticdbPlugin)
+[debug] Plugins.deducer#function took 34.8294 ms
+[debug]           Load.resolveProject(global-plugins) took 65.1916ms
+[debug]         Load.loadTransitive: finalizeProject(Project(id global-plugins, base: C:\Users\jeppe\.sbt\1.0\plugins, plugins: List(<none>))) took 137.1942ms
+[debug] [Loading] Done in C:\Users\jeppe\.sbt\1.0\plugins, returning: (global-plugins)
+[debug]       Load.loadUnit: loadedProjectsRaw took 163.0079ms
+[debug]       Load.loadUnit: cleanEvalClasses took 0.199ms
+[debug]     Load.loadUnit(file:/C:/Users/jeppe/.sbt/1.0/plugins/, ...) took 367.6214ms
+[debug]   Load.apply: load took 683.4685ms
+[debug]   Load.apply: resolveProjects took 12.6343ms
+[debug]   Load.apply: finalTransforms took 98.0727ms
+[debug]   Load.apply: config.delegates took 16.6666ms
+[debug]   Load.apply: Def.make(settings)... took 646.3035ms
+[debug]   Load.apply: structureIndex took 143.3835ms
+[debug]   Load.apply: mkStreams took 2.0973ms
+[info] loading global plugins from C:\Users\jeppe\.sbt\1.0\plugins
+[debug] Running task... Cancel: Signal, check cycles: false, forcegc: true
+[debug] Load.defaultLoad until apply took 3400.5569ms
+[debug]           Load.loadUnit: plugins took 35.5649ms
+[debug]           Load.loadUnit: defsScala took 0.0049ms
+[debug] [Loading] Scanning directory C:\Digi2\chisel-lab-master\chisel-lab-master\lab1\project
+[debug] [Loading] Found non-root projects 
+[debug] [Loading] Done in C:\Digi2\chisel-lab-master\chisel-lab-master\lab1\project, returning: ()
+[debug] deducing auto plugins based on known facts Set(Atom(sbt.plugins.CorePlugin)) and clauses Clauses(Clause(Atom(sbt.plugins.JvmPlugin),Set(Atom(sbt.plugins.IvyPlugin)))
+[debug] Clause(Atom(sbt.ScriptedPlugin),Set(Atom(sbt.plugins.JvmPlugin)))
+[debug] Clause(Atom(sbt.plugins.SbtPlugin),Set(Atom(sbt.ScriptedPlugin)))
+[debug] Clause(Atom(sbt.plugins.SemanticdbPlugin),Set(Atom(sbt.plugins.JvmPlugin)))
+[debug] Clause(Atom(sbt.plugins.JUnitXmlReportPlugin),Set(Atom(sbt.plugins.JvmPlugin)))
+[debug] Clause(Atom(sbt.plugins.MiniDependencyTreePlugin),Set(Atom(sbt.plugins.JvmPlugin)))
+[debug] Clause(Atom(sbt.plugins.CorePlugin),Set(Atom(sbt.plugins.IvyPlugin)))
+[debug] Clause(Atom(sbt.plugins.IvyPlugin),Set(Atom(sbt.plugins.JvmPlugin)))
+[debug] Clause(Atom(sbt.plugins.JvmPlugin),Set(Atom(sbt.plugins.SemanticdbPlugin)))
+[debug] Clause(Atom(sbt.plugins.JvmPlugin),Set(Atom(sbt.plugins.JUnitXmlReportPlugin)))
+[debug] Clause(Atom(sbt.plugins.CorePlugin),Set(Atom(sbt.plugins.Giter8TemplatePlugin)))
+[debug] Clause(Atom(sbt.plugins.JvmPlugin),Set(Atom(sbt.plugins.MiniDependencyTreePlugin))))
+[debug]   :: deduced result: Matched(sbt.plugins.CorePlugin,sbt.plugins.Giter8TemplatePlugin,sbt.plugins.IvyPlugin,sbt.plugins.JvmPlugin,sbt.plugins.MiniDependencyTreePlugin,sbt.plugins.JUnitXmlReportPlugin,sbt.plugins.SemanticdbPlugin)
+[debug] Plugins.deducer#function took 3.4918 ms
+[debug]               Load.resolveProject(lab1-build) took 1.9541ms
+[debug]             Load.loadTransitive: finalizeProject(Project(id lab1-build, base: C:\Digi2\chisel-lab-master\chisel-lab-master\lab1\project, plugins: List(<none>))) took 6.3734ms
+[debug] [Loading] Done in C:\Digi2\chisel-lab-master\chisel-lab-master\lab1\project, returning: (lab1-build)
+[debug]           Load.loadUnit: loadedProjectsRaw took 9.7563ms
+[debug]           Load.loadUnit: cleanEvalClasses took 0.0138ms
+[debug]         Load.loadUnit(file:/C:/Digi2/chisel-lab-master/chisel-lab-master/lab1/project/, ...) took 46.4666ms
+[debug]       Load.apply: load took 48.6778ms
+[debug]       Load.apply: resolveProjects took 0.1486ms
+[debug]       Load.apply: finalTransforms took 23.1849ms
+[debug]       Load.apply: config.delegates took 0.4512ms
+[debug]       Load.apply: Def.make(settings)... took 109.879ms
+[debug]       Load.apply: structureIndex took 53.1732ms
+[debug]       Load.apply: mkStreams took 0.0023ms
+[info] loading project definition from C:\Digi2\chisel-lab-master\chisel-lab-master\lab1\project
+[debug] Running task... Cancel: Signal, check cycles: false, forcegc: true
+[debug]     Load.loadUnit: plugins took 627.7208ms
+[debug]     Load.loadUnit: defsScala took 0.0034ms
+[debug] [Loading] Scanning directory C:\Digi2\chisel-lab-master\chisel-lab-master\lab1
+[debug]       Load.loadUnit: mkEval took 5.2684ms
+[debug] [Loading] Found non-root projects 
+[debug] [Loading] Done in C:\Digi2\chisel-lab-master\chisel-lab-master\lab1, returning: ()
+[debug] deducing auto plugins based on known facts Set(Atom(sbt.plugins.CorePlugin)) and clauses Clauses(Clause(Atom(sbt.plugins.JvmPlugin),Set(Atom(sbt.plugins.IvyPlugin)))
+[debug] Clause(Atom(sbt.ScriptedPlugin),Set(Atom(sbt.plugins.JvmPlugin)))
+[debug] Clause(Atom(sbt.plugins.SbtPlugin),Set(Atom(sbt.ScriptedPlugin)))
+[debug] Clause(Atom(sbt.plugins.SemanticdbPlugin),Set(Atom(sbt.plugins.JvmPlugin)))
+[debug] Clause(Atom(sbt.plugins.JUnitXmlReportPlugin),Set(Atom(sbt.plugins.JvmPlugin)))
+[debug] Clause(Atom(sbt.plugins.MiniDependencyTreePlugin),Set(Atom(sbt.plugins.JvmPlugin)))
+[debug] Clause(Atom(sbt.plugins.CorePlugin),Set(Atom(sbt.plugins.IvyPlugin)))
+[debug] Clause(Atom(sbt.plugins.IvyPlugin),Set(Atom(sbt.plugins.JvmPlugin)))
+[debug] Clause(Atom(sbt.plugins.JvmPlugin),Set(Atom(sbt.plugins.SemanticdbPlugin)))
+[debug] Clause(Atom(sbt.plugins.JvmPlugin),Set(Atom(sbt.plugins.JUnitXmlReportPlugin)))
+[debug] Clause(Atom(sbt.plugins.CorePlugin),Set(Atom(sbt.plugins.Giter8TemplatePlugin)))
+[debug] Clause(Atom(sbt.plugins.JvmPlugin),Set(Atom(sbt.plugins.MiniDependencyTreePlugin))))
+[debug]   :: deduced result: Matched(sbt.plugins.CorePlugin,sbt.plugins.Giter8TemplatePlugin,sbt.plugins.IvyPlugin,sbt.plugins.JvmPlugin,sbt.plugins.MiniDependencyTreePlugin,sbt.plugins.JUnitXmlReportPlugin,sbt.plugins.SemanticdbPlugin)
+[debug] Plugins.deducer#function took 2.2106 ms
+[info] loading settings for project lab1 from build.sbt...
+[debug]         Load.resolveProject(lab1) took 3.6249ms
+[debug]       Load.loadTransitive: finalizeProject(Project(id lab1, base: C:\Digi2\chisel-lab-master\chisel-lab-master\lab1, plugins: List(<none>))) took 6.4583ms
+[debug] [Loading] Done in C:\Digi2\chisel-lab-master\chisel-lab-master\lab1, returning: (lab1)
+[debug]     Load.loadUnit: loadedProjectsRaw took 256.7678ms
+[debug]     Load.loadUnit: cleanEvalClasses took 21.769ms
+[debug]   Load.loadUnit(file:/C:/Digi2/chisel-lab-master/chisel-lab-master/lab1/, ...) took 907.1653ms
+[debug] Load.apply: load took 909.0467ms
+[debug] Load.apply: resolveProjects took 0.117ms
+[debug] Load.apply: finalTransforms took 9.4539ms
+[debug] Load.apply: config.delegates took 0.4377ms
+[debug] Load.apply: Def.make(settings)... took 64.5974ms
+[debug] Load.apply: structureIndex took 21.6851ms
+[debug] Load.apply: mkStreams took 0.0018ms
+[info] set current project to lab1 (in build file:/C:/Digi2/chisel-lab-master/chisel-lab-master/lab1/)
+[debug] > Exec(sbtPopOnFailure, None, None)
+[debug] > Exec(resumeFromFailure, None, None)
+[debug] > Exec(notifyUsersAboutShell, None, None)
+[debug] > Exec(iflast shell, None, None)
+[debug] > Exec(shell, None, None)
+[info] sbt server started at local:sbt-server-10a794f53238c07d07c4
+[debug] Writing bsp connection file
+[info] started sbt server

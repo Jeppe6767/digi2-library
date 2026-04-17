@@ -1,0 +1,130 @@
+[debug] > Exec(early(addDefaultCommands), None, None)
+[debug] > Exec(addDefaultCommands, None, None)
+[debug] > Exec(early(initialize), None, None)
+[debug] > Exec(initialize, None, None)
+[debug] > Exec(early(addPluginSbtFile="""C:\Users\jeppe\AppData\Local\Temp\idea.sbt"""), None, None)
+[debug] > Exec(addPluginSbtFile="""C:\Users\jeppe\AppData\Local\Temp\idea.sbt""", None, None)
+[debug] > Exec(boot, None, None)
+[debug] > Exec(writeSbtVersion, None, None)
+[debug] > Exec(reload, None, None)
+[debug] > Exec(sbtStashOnFailure, None, None)
+[debug] > Exec(onFailure loadFailed, None, None)
+[debug] > Exec(loadp, None, None)
+[info] welcome to sbt 1.11.5 (Eclipse Adoptium Java 21.0.10)
+[debug]       Load.loadUnit: plugins took 104.2329ms
+[debug]       Load.loadUnit: defsScala took 0.2099ms
+[debug] [Loading] Scanning directory C:\Users\jeppe\.sbt\1.0\plugins
+[debug] [Loading] Found non-root projects 
+[debug] [Loading] Done in C:\Users\jeppe\.sbt\1.0\plugins, returning: ()
+[debug] deducing auto plugins based on known facts Set(Atom(sbt.plugins.CorePlugin)) and clauses Clauses(Clause(Atom(sbt.plugins.JvmPlugin),Set(Atom(sbt.plugins.IvyPlugin)))
+[debug] Clause(Atom(sbt.ScriptedPlugin),Set(Atom(sbt.plugins.JvmPlugin)))
+[debug] Clause(Atom(sbt.plugins.SbtPlugin),Set(Atom(sbt.ScriptedPlugin)))
+[debug] Clause(Atom(sbt.plugins.SemanticdbPlugin),Set(Atom(sbt.plugins.JvmPlugin)))
+[debug] Clause(Atom(sbt.plugins.JUnitXmlReportPlugin),Set(Atom(sbt.plugins.JvmPlugin)))
+[debug] Clause(Atom(sbt.plugins.MiniDependencyTreePlugin),Set(Atom(sbt.plugins.JvmPlugin)))
+[debug] Clause(Atom(sbt.plugins.CorePlugin),Set(Atom(sbt.plugins.IvyPlugin)))
+[debug] Clause(Atom(sbt.plugins.IvyPlugin),Set(Atom(sbt.plugins.JvmPlugin)))
+[debug] Clause(Atom(sbt.plugins.JvmPlugin),Set(Atom(sbt.plugins.SemanticdbPlugin)))
+[debug] Clause(Atom(sbt.plugins.JvmPlugin),Set(Atom(sbt.plugins.JUnitXmlReportPlugin)))
+[debug] Clause(Atom(sbt.plugins.CorePlugin),Set(Atom(sbt.plugins.Giter8TemplatePlugin)))
+[debug] Clause(Atom(sbt.plugins.JvmPlugin),Set(Atom(sbt.plugins.MiniDependencyTreePlugin))))
+[debug]   :: deduced result: Matched(sbt.plugins.CorePlugin,sbt.plugins.Giter8TemplatePlugin,sbt.plugins.IvyPlugin,sbt.plugins.JvmPlugin,sbt.plugins.MiniDependencyTreePlugin,sbt.plugins.JUnitXmlReportPlugin,sbt.plugins.SemanticdbPlugin)
+[debug] Plugins.deducer#function took 16.2087 ms
+[debug]           Load.resolveProject(global-plugins) took 44.6699ms
+[debug]         Load.loadTransitive: finalizeProject(Project(id global-plugins, base: C:\Users\jeppe\.sbt\1.0\plugins, plugins: List(<none>))) took 77.0516ms
+[debug] [Loading] Done in C:\Users\jeppe\.sbt\1.0\plugins, returning: (global-plugins)
+[debug]       Load.loadUnit: loadedProjectsRaw took 97.4808ms
+[debug]       Load.loadUnit: cleanEvalClasses took 0.1828ms
+[debug]     Load.loadUnit(file:/C:/Users/jeppe/.sbt/1.0/plugins/, ...) took 210.5274ms
+[debug]   Load.apply: load took 382.6556ms
+[debug]   Load.apply: resolveProjects took 5.6547ms
+[debug]   Load.apply: finalTransforms took 59.6606ms
+[debug]   Load.apply: config.delegates took 20.9462ms
+[debug]   Load.apply: Def.make(settings)... took 429.9065ms
+[debug]   Load.apply: structureIndex took 129.4185ms
+[debug]   Load.apply: mkStreams took 2.895ms
+[info] loading global plugins from C:\Users\jeppe\.sbt\1.0\plugins
+[debug] Running task... Cancel: Signal, check cycles: false, forcegc: true
+[debug] Load.defaultLoad until apply took 2181.583ms
+[debug]           Load.loadUnit: plugins took 21.4683ms
+[debug]           Load.loadUnit: defsScala took 0.0025ms
+[debug] [Loading] Scanning directory C:\Digi2\chisel-lab-master\chisel-lab-master\lab5\project
+[debug]             Load.loadUnit: mkEval took 5.0894ms
+[debug] [Loading] Found non-root projects 
+[debug] [Loading] Done in C:\Digi2\chisel-lab-master\chisel-lab-master\lab5\project, returning: ()
+[debug] deducing auto plugins based on known facts Set(Atom(sbt.plugins.CorePlugin)) and clauses Clauses(Clause(Atom(sbt.plugins.JvmPlugin),Set(Atom(sbt.plugins.IvyPlugin)))
+[debug] Clause(Atom(sbt.ScriptedPlugin),Set(Atom(sbt.plugins.JvmPlugin)))
+[debug] Clause(Atom(sbt.plugins.SbtPlugin),Set(Atom(sbt.ScriptedPlugin)))
+[debug] Clause(Atom(sbt.plugins.SemanticdbPlugin),Set(Atom(sbt.plugins.JvmPlugin)))
+[debug] Clause(Atom(sbt.plugins.JUnitXmlReportPlugin),Set(Atom(sbt.plugins.JvmPlugin)))
+[debug] Clause(Atom(sbt.plugins.MiniDependencyTreePlugin),Set(Atom(sbt.plugins.JvmPlugin)))
+[debug] Clause(Atom(sbt.plugins.CorePlugin),Set(Atom(sbt.plugins.IvyPlugin)))
+[debug] Clause(Atom(sbt.plugins.IvyPlugin),Set(Atom(sbt.plugins.JvmPlugin)))
+[debug] Clause(Atom(sbt.plugins.JvmPlugin),Set(Atom(sbt.plugins.SemanticdbPlugin)))
+[debug] Clause(Atom(sbt.plugins.JvmPlugin),Set(Atom(sbt.plugins.JUnitXmlReportPlugin)))
+[debug] Clause(Atom(sbt.plugins.CorePlugin),Set(Atom(sbt.plugins.Giter8TemplatePlugin)))
+[debug] Clause(Atom(sbt.plugins.JvmPlugin),Set(Atom(sbt.plugins.MiniDependencyTreePlugin))))
+[debug]   :: deduced result: Matched(sbt.plugins.CorePlugin,sbt.plugins.Giter8TemplatePlugin,sbt.plugins.IvyPlugin,sbt.plugins.JvmPlugin,sbt.plugins.MiniDependencyTreePlugin,sbt.plugins.JUnitXmlReportPlugin,sbt.plugins.SemanticdbPlugin)
+[debug] Plugins.deducer#function took 1.4565 ms
+[info] loading settings for project lab5-build from idea.sbt...
+[debug]               Load.resolveProject(lab5-build) took 2.0846ms
+[debug]             Load.loadTransitive: finalizeProject(Project(id lab5-build, base: C:\Digi2\chisel-lab-master\chisel-lab-master\lab5\project, plugins: List(<none>))) took 3.9266ms
+[debug] [Loading] Done in C:\Digi2\chisel-lab-master\chisel-lab-master\lab5\project, returning: (lab5-build)
+[debug]           Load.loadUnit: loadedProjectsRaw took 1768.2558ms
+[debug]           Load.loadUnit: cleanEvalClasses took 3.9668ms
+[debug]         Load.loadUnit(file:/C:/Digi2/chisel-lab-master/chisel-lab-master/lab5/project/, ...) took 1794.3671ms
+[debug]       Load.apply: load took 1795.4858ms
+[debug]       Load.apply: resolveProjects took 0.0721ms
+[debug]       Load.apply: finalTransforms took 17.469ms
+[debug]       Load.apply: config.delegates took 0.4401ms
+[debug]       Load.apply: Def.make(settings)... took 61.405ms
+[debug]       Load.apply: structureIndex took 23.5858ms
+[debug]       Load.apply: mkStreams took 0.0017ms
+[info] loading project definition from C:\Digi2\chisel-lab-master\chisel-lab-master\lab5\project
+[debug] Running task... Cancel: Signal, check cycles: false, forcegc: true
+[debug]     Load.loadUnit: plugins took 2809.0028ms
+[debug]     Load.loadUnit: defsScala took 0.002ms
+[debug] [Loading] Scanning directory C:\Digi2\chisel-lab-master\chisel-lab-master\lab5
+[debug]       Load.loadUnit: mkEval took 0.2364ms
+[debug] [Loading] Found non-root projects 
+[debug] [Loading] Done in C:\Digi2\chisel-lab-master\chisel-lab-master\lab5, returning: ()
+[debug] deducing auto plugins based on known facts Set(Atom(sbt.plugins.CorePlugin)) and clauses Clauses(Clause(Atom(sbt.plugins.JvmPlugin),Set(Atom(sbt.plugins.IvyPlugin)))
+[debug] Clause(Atom(sbt.ScriptedPlugin),Set(Atom(sbt.plugins.JvmPlugin)))
+[debug] Clause(Atom(sbt.plugins.SbtPlugin),Set(Atom(sbt.ScriptedPlugin)))
+[debug] Clause(Atom(sbt.plugins.SemanticdbPlugin),Set(Atom(sbt.plugins.JvmPlugin)))
+[debug] Clause(Atom(sbt.plugins.JUnitXmlReportPlugin),Set(Atom(sbt.plugins.JvmPlugin)))
+[debug] Clause(Atom(sbt.plugins.MiniDependencyTreePlugin),Set(Atom(sbt.plugins.JvmPlugin)))
+[debug] Clause(Atom(org.jetbrains.sbt.GenerateAllManagedSourcesPlugin),Set(Atom(sbt.plugins.JvmPlugin)))
+[debug] Clause(Atom(org.jetbrains.sbt.StructurePlugin),Set(Atom(sbt.plugins.JvmPlugin)))
+[debug] Clause(Atom(org.jetbrains.sbt.IdeaShellPlugin),Set(Atom(sbt.plugins.JvmPlugin)))
+[debug] Clause(Atom(sbt.plugins.CorePlugin),Set(Atom(sbt.plugins.IvyPlugin)))
+[debug] Clause(Atom(sbt.plugins.IvyPlugin),Set(Atom(sbt.plugins.JvmPlugin)))
+[debug] Clause(Atom(sbt.plugins.JvmPlugin),Set(Atom(sbt.plugins.SemanticdbPlugin)))
+[debug] Clause(Atom(sbt.plugins.JvmPlugin),Set(Atom(sbt.plugins.JUnitXmlReportPlugin)))
+[debug] Clause(Atom(sbt.plugins.CorePlugin),Set(Atom(sbt.plugins.Giter8TemplatePlugin)))
+[debug] Clause(Atom(sbt.plugins.JvmPlugin),Set(Atom(sbt.plugins.MiniDependencyTreePlugin)))
+[debug] Clause(Atom(sbt.plugins.JvmPlugin),Set(Atom(org.jetbrains.sbt.GenerateAllManagedSourcesPlugin)))
+[debug] Clause(Atom(sbt.plugins.JvmPlugin),Set(Atom(org.jetbrains.sbt.StructurePlugin)))
+[debug] Clause(Atom(sbt.plugins.JvmPlugin),Set(Atom(org.jetbrains.sbt.IdeaShellPlugin))))
+[debug]   :: deduced result: Matched(sbt.plugins.CorePlugin,sbt.plugins.Giter8TemplatePlugin,sbt.plugins.IvyPlugin,sbt.plugins.JvmPlugin,org.jetbrains.sbt.GenerateAllManagedSourcesPlugin,sbt.plugins.SemanticdbPlugin,sbt.plugins.JUnitXmlReportPlugin,org.jetbrains.sbt.IdeaShellPlugin,org.jetbrains.sbt.StructurePlugin,sbt.plugins.MiniDependencyTreePlugin)
+[debug] Plugins.deducer#function took 2.4376 ms
+[info] loading settings for project lab5 from build.sbt...
+[debug]         Load.resolveProject(lab5) took 57.4101ms
+[debug]       Load.loadTransitive: finalizeProject(Project(id lab5, base: C:\Digi2\chisel-lab-master\chisel-lab-master\lab5, plugins: List(<none>))) took 60.3382ms
+[debug] [Loading] Done in C:\Digi2\chisel-lab-master\chisel-lab-master\lab5, returning: (lab5)
+[debug]     Load.loadUnit: loadedProjectsRaw took 1342.4712ms
+[debug]     Load.loadUnit: cleanEvalClasses took 32.1273ms
+[debug]   Load.loadUnit(file:/C:/Digi2/chisel-lab-master/chisel-lab-master/lab5/, ...) took 4184.2834ms
+[debug] Load.apply: load took 4185.8412ms
+[debug] Load.apply: resolveProjects took 0.135ms
+[debug] Load.apply: finalTransforms took 25.5222ms
+[debug] Load.apply: config.delegates took 0.2574ms
+[debug] Load.apply: Def.make(settings)... took 58.7983ms
+[debug] Load.apply: structureIndex took 19.9974ms
+[debug] Load.apply: mkStreams took 0.0016ms
+[info] set current project to lab5 (in build file:/C:/Digi2/chisel-lab-master/chisel-lab-master/lab5/)
+[debug] > Exec(sbtPopOnFailure, None, None)
+[debug] > Exec(resumeFromFailure, None, None)
+[debug] > Exec(notifyUsersAboutShell, None, None)
+[debug] > Exec(iflast shell, None, None)
+[debug] > Exec(idea-shell, None, None)
